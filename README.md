@@ -87,6 +87,6 @@ main "$@"
 
 ## Version
 
-- Using kamehouse's commit version [3e3f09090](https://github.com/nbrest/kamehouse/tree/3e3f09090)
+- Using kamehouse's commit version [e9b01e20c](https://github.com/nbrest/kamehouse/tree/e9b01e20c)
 
 - The source files are exported automatically from kamehouse with [update-kamehouse-shell-min.sh](https://github.com/nbrest/kamehouse/blob/dev/kamehouse-shell/bin/kamehouse-shell-min/update-kamehouse-shell-min.sh)
